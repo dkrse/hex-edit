@@ -1,0 +1,21 @@
+# Assembled binaries
+*.com
+*.exe
+*.obj
+*.o
+*.bin
+*.lst
+*.map
+
+# Editor backups
+*~
+*.bak
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# LLM working files
+LLM/
